@@ -595,6 +595,8 @@ def procdata(conf,data):
                     "t"     : pvotime,
                 #2.7.1    "v1"    : definedkey["pvenergytoday"]*100,
                     "v2"    : definedkey["pvpowerout"]/10,
+                    "v3"    : definedkey["elocalloadtod"]*100,
+                    "v4"    : definedkey["plocaloadr"]/10,
                     "v6"    : definedkey["pvgridvoltage"]/10
                     }
                 if not conf.pvdisv1 :
@@ -746,4 +748,3 @@ def procdata(conf,data):
             ##print("\t -", ext_result)
     else:
             if conf.verbose : print("\t - " + "Grott extension processing disabled ")
-
