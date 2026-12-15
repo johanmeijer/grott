@@ -101,3 +101,13 @@ def test_name_generation_non_mapped(conf):
     payload = make_payload(conf, serial, "test", "test")
 
     assert payload["name"] == "NCO7410 test"
+
+
+def test_min_bms_cell_temperature_has_unit():
+    "BMS cell temperatures from the MIN layout are published as temperatures"
+    conf = Conf("2.7.7")
+    conf.layout = "T06NNNNXMIN"
+    payload = make_payload(conf, serial, "bms_celltempmin", "bms_celltempmin")
+    assert payload["device_class"] == "temperature"
+    assert payload["unit_of_measurement"] == "°C"
+    assert payload["value_template"] == "{{ value_json.bms_celltempmin | float / 10 }}"

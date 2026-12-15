@@ -1522,7 +1522,7 @@ class Conf :
             "bdc1_faultcode"    : {"value" : 834,"length" : 2,"type" : "num","divide" : 1},
             "bdc1_warncode"     : {"value" : 838,"length" : 2,"type" : "num","divide" : 1},
             "bdc1_vbat"         : {"value" : 842,"length" : 2,"type" : "num","divide" : 100},
-            "bdc1_ibat"         : {"value" : 846,"length" : 2,"type" : "num","divide" : 10},
+            "bdc1_ibat"         : {"value" : 846,"length" : 2,"type" : "numx","divide" : 10},
             "bdc1_soc"          : {"value" : 850,"length" : 2,"type" : "num","divide" : 1},
             "bdc1_vbus1"        : {"value" : 854,"length" : 2,"type" : "num","divide" : 10},
             "bdc1_vbus2"        : {"value" : 858,"length" : 2,"type" : "num","divide" : 10},
@@ -1569,7 +1569,22 @@ class Conf :
             "bms_usingcap"       : {"value" : 1070,"length" : 2,"type" : "num","divide" : 1},
             "bms_fw"             : {"value" : 1074,"length" : 2,"type" : "num","divide" : 1},
             "bms_mcuversion"     : {"value" : 1078,"length" : 2,"type" : "num","divide" : 1},
-            "bms_commtype"       : {"value" : 1082,"length" : 2,"type" : "num","divide" : 1}
+            "bms_commtype"       : {"value" : 1082,"length" : 2,"type" : "num","divide" : 1},
+            # BMS detail registers 3189-3211 (Growatt protocol v1.39). The bdc2_* fields above sit on the same
+            # offsets: on a MIN TL-XH with one BDC and APX batteries these registers hold BMS data, not a second BDC.
+            "bms_maxvoltcellno"  : {"value" : 922,"length" : 2,"type" : "num","divide" : 1},
+            "bms_minvoltcellno"  : {"value" : 926,"length" : 2,"type" : "num","divide" : 1},
+            "bms_celltempavg"    : {"value" : 930,"length" : 2,"type" : "numx","divide" : 10},
+            "bms_celltempmax"    : {"value" : 934,"length" : 2,"type" : "numx","divide" : 10},
+            "bms_celltempmin"    : {"value" : 938,"length" : 2,"type" : "numx","divide" : 10},
+            "bms_maxsoc"         : {"value" : 950,"length" : 2,"type" : "num","divide" : 1},
+            "bms_minsoc"         : {"value" : 954,"length" : 2,"type" : "num","divide" : 1},
+            "bms_parallelbatnum" : {"value" : 958,"length" : 2,"type" : "num","divide" : 1},
+            "bms_deratereason"   : {"value" : 962,"length" : 2,"type" : "num","divide" : 1},
+            "bms_chargerequestflag": {"value" : 1010,"length" : 2,"type" : "num","divide" : 1},
+            # 3230, 3231: highest and lowest single cell voltage
+            "bms_cellvoltmax"    : {"value" : 1086,"length" : 2,"type" : "num","divide" : 1000},
+            "bms_cellvoltmin"    : {"value" : 1090,"length" : 2,"type" : "num","divide" : 1000}
 	      } }
         
         self.recorddict.update(self.recorddict1)
