@@ -580,6 +580,36 @@ mapping = {
         "state_class": "measurement",
         "unit_of_measurement": "A",
     },
+    "bdc1_vbat": {
+        "name": "BDC battery voltage",
+        "device_class": "voltage",
+        "state_class": "measurement",
+        "unit_of_measurement": "V",
+    },
+    "bms_batteryvolt": {
+        "name": "BMS battery voltage",
+        "device_class": "voltage",
+        "state_class": "measurement",
+        "unit_of_measurement": "V",
+    },
+    "bms_batterycurr": {
+        "name": "BMS battery current",
+        "device_class": "current",
+        "state_class": "measurement",
+        "unit_of_measurement": "A",
+    },
+    "bms_maxdischrcurr": {
+        "name": "BMS max discharge current",
+        "device_class": "current",
+        "state_class": "measurement",
+        "unit_of_measurement": "A",
+    },
+    "bms_constantvolt": {
+        "name": "BMS charge voltage limit",
+        "device_class": "voltage",
+        "state_class": "measurement",
+        "unit_of_measurement": "V",
+    },
     "bms_celltempavg": {
         "name": "Battery cell temperature (mid)",
         "device_class": "temperature",
