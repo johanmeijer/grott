@@ -1559,11 +1559,11 @@ class Conf :
             "bms_batteryvolt"    : {"value" : 1030,"length" : 2,"type" : "num","divide" : 10},
             "bms_batterycurr"    : {"value" : 1034,"length" : 2,"type" : "numx","divide" : 10},
             "bms_batterytemp"    : {"value" : 1038,"length" : 2,"type" : "num","divide" : 10},
-            "bms_maxcurr"        : {"value" : 1042,"length" : 2,"type" : "num","divide" : 10},
+            "bms_maxcurr"        : {"value" : 1042,"length" : 2,"type" : "num","divide" : 100},
             "bms_deltavolt"      : {"value" : 1046,"length" : 2,"type" : "num","divide" : 100},
             "bms_cyclecnt"       : {"value" : 1050,"length" : 2,"type" : "num","divide" : 1},
             "bms_soh"            : {"value" : 1054,"length" : 2,"type" : "num","divide" : 1},
-            "bms_constantvolt"   : {"value" : 1058,"length" : 2,"type" : "num","divide" : 10},
+            "bms_constantvolt"   : {"value" : 1058,"length" : 2,"type" : "num","divide" : 100},
             "bms_bms_info"        : {"value" : 1062,"length" : 2,"type" : "num","divide" : 1},
             "bms_packinfo"       : {"value" : 1066,"length" : 2,"type" : "num","divide" : 1},
             "bms_usingcap"       : {"value" : 1070,"length" : 2,"type" : "num","divide" : 1},
@@ -1582,8 +1582,8 @@ class Conf :
             "bms_parallelbatnum" : {"value" : 958,"length" : 2,"type" : "num","divide" : 1},
             "bms_deratereason"   : {"value" : 962,"length" : 2,"type" : "num","divide" : 1},
             "bms_chargerequestflag": {"value" : 1010,"length" : 2,"type" : "num","divide" : 1},
-            # 3220: max discharge current, shown by the Growatt app as "BmsMaxCurr" (0.1 A); bms_deltavolt reads the same register
-            "bms_maxdischrcurr"  : {"value" : 1046,"length" : 2,"type" : "num","divide" : 10},
+            # 3220: max discharge current, 0.01 A as v1.39 says (the Growatt app shows it 10x high as "BmsMaxCurr"); bms_deltavolt reads the same register
+            "bms_maxdischrcurr"  : {"value" : 1046,"length" : 2,"type" : "num","divide" : 100},
             # 3230, 3231: highest and lowest single cell voltage
             "bms_cellvoltmax"    : {"value" : 1086,"length" : 2,"type" : "num","divide" : 1000},
             "bms_cellvoltmin"    : {"value" : 1090,"length" : 2,"type" : "num","divide" : 1000}

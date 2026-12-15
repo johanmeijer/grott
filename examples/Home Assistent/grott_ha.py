@@ -604,12 +604,6 @@ mapping = {
         "state_class": "measurement",
         "unit_of_measurement": "A",
     },
-    "bms_constantvolt": {
-        "name": "BMS charge voltage limit",
-        "device_class": "voltage",
-        "state_class": "measurement",
-        "unit_of_measurement": "V",
-    },
     "bms_celltempavg": {
         "name": "Battery cell temperature (mid)",
         "device_class": "temperature",
